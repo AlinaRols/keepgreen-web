@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/kg.css?v=1795784669">
+<link rel="stylesheet" href="assets/kg.css?v=1796314207">
 </head>
 <body data-hero="f">
 
@@ -242,6 +242,16 @@
   </div>
 </div></section>
 
+<!-- 4b · TUTORIALES EN VÍDEO (vid=1 aquí, tras las muestras · vid=2 entre opiniones e instalación · vid=0 oculto) -->
+<section class="sec vids" id="videos"><div class="wrap">
+  <div class="sec-head reveal"><div><span class="eyebrow">Tutoriales en vídeo</span><h2>Cómo instalar césped artificial, paso a paso</h2></div><a class="vd-all" href="#guias">Ver todas las guías <i>→</i></a></div>
+  <div class="vd-g reveal">
+    <article class="vd"><div class="vd-t" role="button" tabindex="0" data-yt="HdazwKOkhII" aria-label="Ver el vídeo: cómo colocar césped artificial sobre tierra"><img src="assets/videos/tutorial-tierra.webp" alt="" loading="lazy"><span class="vd-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><h3>Sobre tierra</h3><p>Qué materiales necesitas y cómo hacerlo paso a paso para que quede bien fijado en tu jardín.</p></article>
+    <article class="vd"><div class="vd-t" role="button" tabindex="0" data-yt="lJotkZQ714k" aria-label="Ver el vídeo: cómo instalar césped artificial sobre cemento u hormigón"><img src="assets/videos/tutorial-cemento.webp" alt="" loading="lazy"><span class="vd-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><h3>Sobre cemento u hormigón</h3><p>Cómo colocarlo para que quede fijado, sin imperfecciones y aguante el paso del tiempo.</p></article>
+    <article class="vd"><div class="vd-t" role="button" tabindex="0" data-yt="DSdcDaQJoLs" aria-label="Ver el vídeo: cómo instalar césped artificial sobre baldosa"><img src="assets/videos/tutorial-baldosa.webp" alt="" loading="lazy"><span class="vd-p" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div><h3>Sobre baldosa</h3><p>Una forma sencilla de ponerlo sobre baldosa sin que se despegue con el uso.</p></article>
+  </div>
+</div></section>
+
 <!-- 5 · OPINIONES -->
 <section class="sec reviews" id="opiniones">
   <div class="wrap"><div class="rev-head reveal">
@@ -439,6 +449,8 @@ if(q.get('cta')!=='verde')document.body.classList.add('spk');
 var fn=q.get('font')||'1';if(/^[234]$/.test(fn)){document.body.classList.add('fn'+fn);var fl=document.createElement('link');fl.rel='stylesheet';fl.href='https://fonts.googleapis.com/css2?family='+({2:'Manrope:wght@400;500;600;700;800',3:'Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400',4:'Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800'})[fn]+'&display=swap';document.head.appendChild(fl)}
 var ab=q.get('ab')||'4';if(/^[1234]$/.test(ab))document.body.classList.add('ab'+ab);
 var ft=q.get('ft')||'2';if(/^[123]$/.test(ft))document.body.classList.add('ft'+ft);
+var vid=q.get('vid')||'1';var vsec=document.getElementById('videos');if(vsec){if(vid==='0')vsec.hidden=true;else if(vid==='2'){document.body.classList.add('vid2');var vop=document.getElementById('opiniones');vop.parentNode.insertBefore(vsec,vop.nextSibling)}else document.body.classList.add('vid1')}
+document.querySelectorAll('.vd-t[data-yt]').forEach(function(b){var go=function(){if(b.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.appendChild(f);b.classList.add('on')};b.addEventListener('click',go);b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 var mmo=q.get('mmo')||'1';if(mmo==='2')document.body.classList.add('mmo2');var mpie=q.get('mpie')||'2';if(mpie==='2')document.body.classList.add('mpie2');
 var col=q.get('color')||'rosa';if(col!=='antes'){document.body.classList.add('mono');if(col==='verde')document.body.classList.add('nopink')}
 var si=q.get('si')||'1';if(/^[12]$/.test(si))document.body.classList.add('si'+si);if(si==='2')document.body.classList.add('si1');
