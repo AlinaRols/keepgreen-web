@@ -1714,3 +1714,15 @@ body.vid2 .vids{padding:0 0 80px}
   .vd h3{margin-top:12px}
   .vd p{font-size:12.5px}
 }
+
+/* tutoriales · miniatura con la presentadora, recuadro pequeño con el primer plano y play abajo a la izquierda */
+.vd-t img.vd-in{position:absolute;right:12px;bottom:12px;z-index:1;width:35%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:3px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.vd-t::after{background:linear-gradient(180deg,rgba(15,25,15,0) 55%,rgba(15,25,15,.28))}
+.vd-p{left:14px;top:auto;bottom:14px;margin:0;width:54px;height:54px}
+.vd-p svg{width:21px;height:21px}
+.vd-t.on img.vd-in,.vd-t.on .vd-p{display:none}
+@media(hover:hover){
+  .vd-t:hover img.vd-in{transform:none}
+  .vd-t:hover::after{background:linear-gradient(180deg,rgba(15,25,15,.05) 40%,rgba(15,25,15,.38))}
+}
+@media(max-width:900px){.vd-p{left:10px;bottom:10px;width:44px;height:44px;margin:0}.vd-p svg{width:18px;height:18px}.vd-t img.vd-in{right:8px;bottom:8px;border-width:2px;border-radius:8px}}
